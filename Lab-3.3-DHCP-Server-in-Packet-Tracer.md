@@ -65,3 +65,5 @@ all three should come back. run them twice if the first packet times out.
 
 short lab compared to 2-1 since most of it was already built. vlan 1 showed up/down after i put the address on it and i thought the `no shutdown` had not taken, but it just does that until something in vlan 1 has a live link, and it went up/up as soon as the server was cabled.
 Done!!!
+
+*formatting and creation of this tech doc was made with the assistance of AI
