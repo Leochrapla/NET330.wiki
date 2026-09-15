@@ -1,20 +1,26 @@
+# Lab 1.1 Simple Network Hardware Lab
 
-LAB 1.1 Simple Network Hardware Lab
-Password reset Standard Operating Procedure (SOP)
-Connect switch to workstation and open it in PuTTY
-Disconnect the power cord from the switch and begin to hold the mode button
-Continue to hold the mode button as the power cord is plugged back in, and continue to hold either till the SYSTEM LED turns solid green from flashing green or switch: appears in the console
-In the console, type flash_init
-Followed by dir flash
-Command: rename: flash:config.text flash:config.old
-Command: boot
-Answer no when the initial configuration prompt appears
-Once NVRAM message pops up, hit enter to get to ‘switch>’. Type ‘enable’ to get to privileged EXEC mode
-Configure file to original name: rename flash:config.old flash:config.text
-Run copy flash:config.text system:running-config
-Run ‘configure terminal’ to enter config if not already there. Run ‘enable secret’ and ‘enable password’ to set passwords. Secret password is used whenever you want to run enable. Password is for the switch itself. 
-SECRET: bad
-PASSWORD: badpassword
-Exit config mode and run ‘write memory’
-YOU HAVE SUCCESSFULLY RESET YOUR PASSWORD
-(Created in joint with Alexander Reinsburrow And Cameron Dugger)
+*created as a joint project with Alexander Reinsburrow and Cameron Dugger*
+
+## Password Reset SOP
+
+this is the procedure for recovering a switch you are locked out of, done from the console.
+
+1. connect the switch to the workstation and open it in PuTTY
+2. disconnect the power cord from the switch and hold down the mode button
+3. keep holding the mode button as the power cord is plugged back in, until the SYSTEM LED goes from flashing green to solid green or `switch:` appears in the console
+4. `flash_init`
+5. `dir flash:`
+6. `rename flash:config.text flash:config.old`
+7. `boot`
+8. answer `no` when the initial configuration prompt appears
+9. once the NVRAM message pops up, hit enter to get to `switch>`, then run `enable` for privileged exec mode
+10. put the config file back to its original name with `rename flash:config.old flash:config.text`
+11. `copy flash:config.text system:running-config`
+12. `configure terminal` if you are not already in config mode, then set both passwords:
+    - `enable secret (password)`
+    - `enable password (password)`
+    - the secret is what you enter whenever you run `enable`, the password is for the switch itself
+13. exit config mode and run `write memory`
+
+**YOU HAVE SUCCESSFULLY RESET YOUR PASSWORD**
