@@ -1,4 +1,3 @@
-# Lab 8-1 OSPF
 
 in this lab we are going to configure ospf across 4 routers so the east pc can ping the west pc. X = 22 for all addressing.
 
@@ -112,3 +111,4 @@ last we are going to make sure everything can talk.
 4. run `show ip route` on West
 
 Done!!!
+*formatting and creation of this tech doc was made with the assistance of AI
